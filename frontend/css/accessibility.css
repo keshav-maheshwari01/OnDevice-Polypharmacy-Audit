@@ -1,0 +1,15 @@
+:focus-visible {
+  outline: 3px solid #1769d0;
+  outline-offset: 3px;
+}
+
+.drop-zone:focus-visible,
+.candidate:focus-visible,
+.medicine-check:has(input:focus-visible) {
+  outline: 3px solid #1769d0;
+  outline-offset: 3px;
+}
+
+.drop-zone[aria-busy="true"] {
+  cursor: progress;
+}
