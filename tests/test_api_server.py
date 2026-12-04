@@ -68,6 +68,12 @@ def test_health_models_catalog_and_references():
     ep_ref = get_reference_image("epillid", "00002-4463-30_B5155ACA")
     assert Path(ep_ref.path).exists()
 
+    # Cloud deploy asset bundle exists for serverless / Docker deployments without raw data/
+    deploy_root = FRONTEND_DIR.parent / "local-data" / "deploy_assets"
+    assert (deploy_root / "samples_manifest.json").exists()
+    assert len(list((deploy_root / "mediseg_refs").glob("*.jpg"))) == 32
+    assert len(list((deploy_root / "epillid_refs").glob("*.jpg"))) == 648
+
 
 def test_scan_mediseg_and_epillid_648_with_288x216_support():
     # Low-quality dark image rejected

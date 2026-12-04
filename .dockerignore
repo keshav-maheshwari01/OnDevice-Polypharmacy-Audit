@@ -1,0 +1,9 @@
+.venv/
+data/
+.git/
+__pycache__/
+.pytest_cache/
+notebooks/
+models/*.pt
+models/*.onnx
+local-data/custom_refs/

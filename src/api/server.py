@@ -5,6 +5,7 @@ from __future__ import annotations
 import base64
 import io
 import json
+import os
 import re
 import threading
 from pathlib import Path
@@ -122,6 +123,23 @@ class _AppState:
                             "label": f"ePillID test ({row['pilltype_id'].split('_')[0]})",
                         }
                     )
+
+        if not samples:
+            deploy_dir = ROOT_DIR / self.cfg["paths"]["local_data_root"] / "deploy_assets"
+            manifest_path = deploy_dir / "samples_manifest.json"
+            if manifest_path.exists():
+                for entry in json.loads(manifest_path.read_text(encoding="utf-8")):
+                    fp = deploy_dir / entry["rel_path"]
+                    if fp.exists():
+                        samples.append(
+                            {
+                                "id": entry["id"],
+                                "catalog": entry["catalog"],
+                                "file_name": entry["file_name"],
+                                "path": str(fp),
+                                "label": entry["label"],
+                            }
+                        )
         return samples
 
     def _build_mediseg_ref_map(self) -> dict[str, Path]:
@@ -134,16 +152,26 @@ class _AppState:
                 fp = crops_dir / grp.iloc[0]["crop_path"]
                 if fp.exists():
                     mapping[str(cid)] = fp
+        if not mapping:
+            deploy_refs = ROOT_DIR / self.cfg["paths"]["local_data_root"] / "deploy_assets" / "mediseg_refs"
+            if deploy_refs.exists():
+                for fp in deploy_refs.glob("*.jpg"):
+                    mapping[fp.stem] = fp
         return mapping
 
     def _build_epillid_ref_map(self) -> dict[str, Path]:
         epill_root = ROOT_DIR / self.cfg["paths"].get("epillid_images_dir", "data/raw/epillid/ePillID_data/classification_data")
+        deploy_refs = ROOT_DIR / self.cfg["paths"]["local_data_root"] / "deploy_assets" / "epillid_refs"
         cat648 = self.scanner.epillid_catalogs.get(648, [])
         mapping: dict[str, Path] = {}
         for item in cat648:
             fp = epill_root / item["ref_path"]
             if fp.exists():
                 mapping[item["id"]] = fp
+            else:
+                thumb = deploy_refs / f"{item['id']}.jpg"
+                if thumb.exists():
+                    mapping[item["id"]] = thumb
         return mapping
 
 
@@ -419,7 +447,9 @@ if FRONTEND_DIR.exists():
 def main() -> None:
     import uvicorn
 
-    uvicorn.run("src.api.server:app", host="127.0.0.1", port=8000, reload=False)
+    host = os.environ.get("HOST", "127.0.0.1")
+    port = int(os.environ.get("PORT", "8000"))
+    uvicorn.run("src.api.server:app", host=host, port=port, reload=False)
 
 
 if __name__ == "__main__":

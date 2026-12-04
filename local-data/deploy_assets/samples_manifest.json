@@ -1,0 +1,30 @@
+[
+  {
+    "id": "mediseg-1",
+    "catalog": "mediseg_32",
+    "file_name": "20240228_171059_jpg.rf.ff4fd222079170b82f7cf9a81f2c0001.jpg",
+    "rel_path": "samples/20240228_171059_jpg.rf.ff4fd222079170b82f7cf9a81f2c0001.jpg",
+    "label": "MEDISEG test (6 pills)"
+  },
+  {
+    "id": "mediseg-2",
+    "catalog": "mediseg_32",
+    "file_name": "1787_jpg.rf.c4ccec3056414ecb2aecee0a4fe23934.jpg",
+    "rel_path": "samples/1787_jpg.rf.c4ccec3056414ecb2aecee0a4fe23934.jpg",
+    "label": "MEDISEG test (5 pills)"
+  },
+  {
+    "id": "epillid-3",
+    "catalog": "epillid_648",
+    "file_name": "3766.jpg",
+    "rel_path": "samples/3766.jpg",
+    "label": "ePillID test (00002-4463-30)"
+  },
+  {
+    "id": "epillid-4",
+    "catalog": "epillid_40",
+    "file_name": "882.jpg",
+    "rel_path": "samples/882.jpg",
+    "label": "ePillID test (62559-1507-00)"
+  }
+]
