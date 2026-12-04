@@ -1,0 +1,16 @@
+{
+  "evaluated_images": 97,
+  "total_gt_pills": 565,
+  "matched_gt_pills_at_iou_0_5": 447,
+  "detection_recall_on_sample": 0.7912,
+  "end_to_end_top1_on_detected": 0.877,
+  "end_to_end_top5_on_detected": 0.9799,
+  "overall_gt_pill_top1": 0.6938,
+  "overall_gt_pill_top5": 0.7752,
+  "latency_ms_cpu_xnnpack": {
+    "detector_mean": 47.27,
+    "classifier_all_crops_mean": 27.89,
+    "total_mean": 94.11,
+    "total_p95": 133.12
+  }
+}

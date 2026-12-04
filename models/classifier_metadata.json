@@ -1,0 +1,177 @@
+{
+  "architecture": "mobilenet_v3_small",
+  "device_trained": "cuda",
+  "num_classes": 32,
+  "class_names": [
+    "HK-05565",
+    "HK-27294",
+    "HK-34319",
+    "HK-41421",
+    "HK-42885",
+    "HK-42892",
+    "HK-43787",
+    "HK-43821",
+    "HK-44466",
+    "HK-44618",
+    "HK-44679",
+    "HK-45062",
+    "HK-47882",
+    "HK-48662",
+    "HK-49649",
+    "HK-51223",
+    "HK-54320",
+    "HK-55631",
+    "HK-56581",
+    "HK-56582",
+    "HK-56748",
+    "HK-60268",
+    "HK-61383",
+    "HK-62094",
+    "HK-62748",
+    "HK-63599",
+    "HK-64095",
+    "HK-64276",
+    "HK-64636",
+    "HK-65191",
+    "HK-65248",
+    "HK-66464"
+  ],
+  "input_size": 224,
+  "best_metrics": {
+    "best_epoch": 11,
+    "val_top1": 0.8826045627376425,
+    "val_top5": 0.9771863117870723,
+    "val_macro_f1": 0.8328019527991949
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0935,
+      "val_top1": 0.6383,
+      "val_top5": 0.8736,
+      "val_macro_f1": 0.5369
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.4549,
+      "val_top1": 0.7448,
+      "val_top5": 0.9468,
+      "val_macro_f1": 0.6568
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2453,
+      "val_top1": 0.7961,
+      "val_top5": 0.9534,
+      "val_macro_f1": 0.7359
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1154,
+      "val_top1": 0.8051,
+      "val_top5": 0.9644,
+      "val_macro_f1": 0.7431
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0356,
+      "val_top1": 0.8222,
+      "val_top5": 0.961,
+      "val_macro_f1": 0.7575
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.972,
+      "val_top1": 0.8322,
+      "val_top5": 0.9677,
+      "val_macro_f1": 0.7704
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.926,
+      "val_top1": 0.8508,
+      "val_top5": 0.9667,
+      "val_macro_f1": 0.7966
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8866,
+      "val_top1": 0.856,
+      "val_top5": 0.972,
+      "val_macro_f1": 0.8106
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.8517,
+      "val_top1": 0.8593,
+      "val_top5": 0.9729,
+      "val_macro_f1": 0.8132
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.8198,
+      "val_top1": 0.8598,
+      "val_top5": 0.9748,
+      "val_macro_f1": 0.8227
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.7986,
+      "val_top1": 0.8826,
+      "val_top5": 0.9772,
+      "val_macro_f1": 0.8328
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7822,
+      "val_top1": 0.8769,
+      "val_top5": 0.9762,
+      "val_macro_f1": 0.8337
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.7722,
+      "val_top1": 0.8817,
+      "val_top5": 0.9758,
+      "val_macro_f1": 0.8409
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.758,
+      "val_top1": 0.8798,
+      "val_top5": 0.9762,
+      "val_macro_f1": 0.8406
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.7503,
+      "val_top1": 0.8812,
+      "val_top5": 0.9753,
+      "val_macro_f1": 0.8435
+    }
+  ],
+  "unknown_threshold": 0.85,
+  "test_metrics": {
+    "test_top1": 0.8794,
+    "test_top5": 0.9816,
+    "test_macro_f1": 0.8304,
+    "test_abstention_rate": 0.4675,
+    "test_accepted_top1": 0.9894
+  },
+  "tflite_export": {
+    "tflite_path": "models\\classifier.tflite",
+    "size_mb": 5.931,
+    "input_shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "input_layout": "NHWC",
+    "output_shape": [
+      1,
+      32
+    ],
+    "max_abs_diff_vs_pytorch": 5e-06
+  }
+}

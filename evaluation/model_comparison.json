@@ -1,0 +1,62 @@
+{
+  "epillid_40": {
+    "num_classes": 40,
+    "val_top1": 0.825,
+    "val_top5": 0.925,
+    "test_top1": 0.725,
+    "test_top5": 0.85,
+    "calibrated_threshold": 0.8,
+    "test_abstention_at_thr": 0.425,
+    "ood_mediseg_rejection_at_thr": 0.8583,
+    "model_size_mb": 6.076
+  },
+  "epillid_100": {
+    "num_classes": 100,
+    "val_top1": 0.7,
+    "val_top5": 0.88,
+    "test_top1": 0.63,
+    "test_top5": 0.83,
+    "calibrated_threshold": 0.65,
+    "test_abstention_at_thr": 0.38,
+    "ood_mediseg_rejection_at_thr": 0.8167,
+    "model_size_mb": 6.31
+  },
+  "epillid_250": {
+    "num_classes": 250,
+    "val_top1": 0.608,
+    "val_top5": 0.808,
+    "test_top1": 0.632,
+    "test_top5": 0.888,
+    "calibrated_threshold": 0.8,
+    "test_abstention_at_thr": 0.448,
+    "ood_mediseg_rejection_at_thr": 0.8167,
+    "model_size_mb": 6.897
+  },
+  "epillid_648": {
+    "num_classes": 648,
+    "val_top1": 0.5602,
+    "val_top5": 0.8534,
+    "test_top1": 0.5741,
+    "test_top5": 0.8194,
+    "calibrated_threshold": 0.9,
+    "test_abstention_at_thr": 0.6219,
+    "ood_mediseg_rejection_at_thr": 0.8167,
+    "model_size_mb": 8.453
+  },
+  "mediseg_32": {
+    "num_classes": 32,
+    "val_top1": 0.8826,
+    "val_top5": 0.9772,
+    "test_top1": 0.8794,
+    "test_top5": 0.9816,
+    "test_macro_f1": 0.8304,
+    "calibrated_threshold": 0.85,
+    "test_abstention_at_thr": 0.4675,
+    "ood_epillid_rejection_at_thr": 0.9417,
+    "detector_precision": 0.9706,
+    "detector_recall": 0.8874,
+    "detector_map50": 0.9643,
+    "classifier_tflite_mb": 5.931,
+    "detector_tflite_mb": 12.539
+  }
+}
