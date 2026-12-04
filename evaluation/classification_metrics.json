@@ -1,0 +1,481 @@
+{
+  "model": "mobilenet_v3_small",
+  "num_classes": 32,
+  "val_top1": 0.8826,
+  "val_top5": 0.9772,
+  "val_macro_f1": 0.8328,
+  "test_top1": 0.8794,
+  "test_top5": 0.9816,
+  "test_macro_f1": 0.8304,
+  "unknown_threshold": 0.85,
+  "test_abstention_rate": 0.4675,
+  "test_accepted_top1": 0.9894,
+  "ood_unknown_samples": 120,
+  "ood_rejection_rate_at_threshold": 0.9417,
+  "threshold_sweep": [
+    {
+      "threshold": 0.2,
+      "val_coverage": 0.9957,
+      "val_abstention_rate": 0.0043,
+      "val_accepted_top1": 0.885,
+      "ood_unknown_rejection_rate": 0.0417
+    },
+    {
+      "threshold": 0.25,
+      "val_coverage": 0.9848,
+      "val_abstention_rate": 0.0152,
+      "val_accepted_top1": 0.889,
+      "ood_unknown_rejection_rate": 0.1333
+    },
+    {
+      "threshold": 0.3,
+      "val_coverage": 0.971,
+      "val_abstention_rate": 0.029,
+      "val_accepted_top1": 0.8977,
+      "ood_unknown_rejection_rate": 0.2667
+    },
+    {
+      "threshold": 0.35,
+      "val_coverage": 0.9506,
+      "val_abstention_rate": 0.0494,
+      "val_accepted_top1": 0.9085,
+      "ood_unknown_rejection_rate": 0.3083
+    },
+    {
+      "threshold": 0.4,
+      "val_coverage": 0.9278,
+      "val_abstention_rate": 0.0722,
+      "val_accepted_top1": 0.9185,
+      "ood_unknown_rejection_rate": 0.4
+    },
+    {
+      "threshold": 0.45,
+      "val_coverage": 0.904,
+      "val_abstention_rate": 0.096,
+      "val_accepted_top1": 0.9311,
+      "ood_unknown_rejection_rate": 0.4583
+    },
+    {
+      "threshold": 0.5,
+      "val_coverage": 0.8755,
+      "val_abstention_rate": 0.1245,
+      "val_accepted_top1": 0.9419,
+      "ood_unknown_rejection_rate": 0.5167
+    },
+    {
+      "threshold": 0.55,
+      "val_coverage": 0.8508,
+      "val_abstention_rate": 0.1492,
+      "val_accepted_top1": 0.9492,
+      "ood_unknown_rejection_rate": 0.55
+    },
+    {
+      "threshold": 0.6,
+      "val_coverage": 0.8208,
+      "val_abstention_rate": 0.1792,
+      "val_accepted_top1": 0.9577,
+      "ood_unknown_rejection_rate": 0.6333
+    },
+    {
+      "threshold": 0.65,
+      "val_coverage": 0.7899,
+      "val_abstention_rate": 0.2101,
+      "val_accepted_top1": 0.9639,
+      "ood_unknown_rejection_rate": 0.6833
+    },
+    {
+      "threshold": 0.7,
+      "val_coverage": 0.7467,
+      "val_abstention_rate": 0.2533,
+      "val_accepted_top1": 0.9694,
+      "ood_unknown_rejection_rate": 0.7667
+    },
+    {
+      "threshold": 0.75,
+      "val_coverage": 0.6892,
+      "val_abstention_rate": 0.3108,
+      "val_accepted_top1": 0.9731,
+      "ood_unknown_rejection_rate": 0.8417
+    },
+    {
+      "threshold": 0.8,
+      "val_coverage": 0.6293,
+      "val_abstention_rate": 0.3707,
+      "val_accepted_top1": 0.9804,
+      "ood_unknown_rejection_rate": 0.8917
+    },
+    {
+      "threshold": 0.85,
+      "val_coverage": 0.5271,
+      "val_abstention_rate": 0.4729,
+      "val_accepted_top1": 0.9793,
+      "ood_unknown_rejection_rate": 0.9417
+    },
+    {
+      "threshold": 0.9,
+      "val_coverage": 0.3413,
+      "val_abstention_rate": 0.6587,
+      "val_accepted_top1": 0.9903,
+      "ood_unknown_rejection_rate": 0.975
+    }
+  ],
+  "per_class_report": {
+    "HK-05565": {
+      "precision": 0.7883211678832117,
+      "recall": 0.7769784172661871,
+      "f1-score": 0.782608695652174,
+      "support": 139.0
+    },
+    "HK-27294": {
+      "precision": 0.8035714285714286,
+      "recall": 0.8653846153846154,
+      "f1-score": 0.8333333333333334,
+      "support": 104.0
+    },
+    "HK-34319": {
+      "precision": 0.65625,
+      "recall": 0.875,
+      "f1-score": 0.75,
+      "support": 24.0
+    },
+    "HK-41421": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "HK-42885": {
+      "precision": 0.9230769230769231,
+      "recall": 0.8,
+      "f1-score": 0.8571428571428571,
+      "support": 15.0
+    },
+    "HK-42892": {
+      "precision": 0.90625,
+      "recall": 0.7733333333333333,
+      "f1-score": 0.8345323741007195,
+      "support": 75.0
+    },
+    "HK-43787": {
+      "precision": 0.9205298013245033,
+      "recall": 0.9586206896551724,
+      "f1-score": 0.9391891891891891,
+      "support": 145.0
+    },
+    "HK-43821": {
+      "precision": 0.8260869565217391,
+      "recall": 0.6551724137931034,
+      "f1-score": 0.7307692307692307,
+      "support": 29.0
+    },
+    "HK-44466": {
+      "precision": 0.9333333333333333,
+      "recall": 0.7887323943661971,
+      "f1-score": 0.8549618320610687,
+      "support": 71.0
+    },
+    "HK-44618": {
+      "precision": 0.9800995024875622,
+      "recall": 0.9800995024875622,
+      "f1-score": 0.9800995024875622,
+      "support": 201.0
+    },
+    "HK-44679": {
+      "precision": 0.8,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.64,
+      "support": 15.0
+    },
+    "HK-45062": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1-score": 0.875,
+      "support": 8.0
+    },
+    "HK-47882": {
+      "precision": 0.5,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.6486486486486487,
+      "support": 13.0
+    },
+    "HK-48662": {
+      "precision": 0.8695652173913043,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.8695652173913043,
+      "support": 69.0
+    },
+    "HK-49649": {
+      "precision": 0.7,
+      "recall": 0.6829268292682927,
+      "f1-score": 0.691358024691358,
+      "support": 41.0
+    },
+    "HK-51223": {
+      "precision": 0.2926829268292683,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.43636363636363634,
+      "support": 14.0
+    },
+    "HK-54320": {
+      "precision": 0.8666666666666667,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.8125,
+      "support": 17.0
+    },
+    "HK-55631": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "HK-56581": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.96,
+      "support": 26.0
+    },
+    "HK-56582": {
+      "precision": 0.8571428571428571,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.8888888888888888,
+      "support": 13.0
+    },
+    "HK-56748": {
+      "precision": 0.4576271186440678,
+      "recall": 0.5869565217391305,
+      "f1-score": 0.5142857142857142,
+      "support": 46.0
+    },
+    "HK-60268": {
+      "precision": 0.5,
+      "recall": 0.65,
+      "f1-score": 0.5652173913043478,
+      "support": 20.0
+    },
+    "HK-61383": {
+      "precision": 0.7903225806451613,
+      "recall": 0.8909090909090909,
+      "f1-score": 0.8376068376068376,
+      "support": 55.0
+    },
+    "HK-62094": {
+      "precision": 0.9963898916967509,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9769911504424779,
+      "support": 288.0
+    },
+    "HK-62748": {
+      "precision": 0.7894736842105263,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8108108108108109,
+      "support": 18.0
+    },
+    "HK-63599": {
+      "precision": 0.9555555555555556,
+      "recall": 1.0,
+      "f1-score": 0.9772727272727273,
+      "support": 43.0
+    },
+    "HK-64095": {
+      "precision": 0.8787878787878788,
+      "recall": 0.8787878787878788,
+      "f1-score": 0.8787878787878788,
+      "support": 66.0
+    },
+    "HK-64276": {
+      "precision": 0.967741935483871,
+      "recall": 0.967741935483871,
+      "f1-score": 0.967741935483871,
+      "support": 62.0
+    },
+    "HK-64636": {
+      "precision": 0.8571428571428571,
+      "recall": 0.6708074534161491,
+      "f1-score": 0.7526132404181185,
+      "support": 161.0
+    },
+    "HK-65191": {
+      "precision": 1.0,
+      "recall": 0.9931506849315068,
+      "f1-score": 0.9965635738831615,
+      "support": 292.0
+    },
+    "HK-65248": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "HK-66464": {
+      "precision": 0.9090909090909091,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.9090909090909091,
+      "support": 11.0
+    },
+    "accuracy": 0.879359095193214,
+    "macro avg": {
+      "precision": 0.8312721622651993,
+      "recall": 0.8488855436259648,
+      "f1-score": 0.8303732375033384,
+      "support": 2122.0
+    },
+    "weighted avg": {
+      "precision": 0.8941399760647751,
+      "recall": 0.879359095193214,
+      "f1-score": 0.883118081816719,
+      "support": 2122.0
+    }
+  },
+  "failure_examples": [
+    {
+      "crop_path": "test/img584_ann1024_HK-64095.jpg",
+      "true_catalog_id": "HK-64095",
+      "pred_catalog_id": "HK-05565",
+      "confidence": 0.2344
+    },
+    {
+      "crop_path": "test/img5385_ann9216_HK-27294.jpg",
+      "true_catalog_id": "HK-27294",
+      "pred_catalog_id": "HK-64636",
+      "confidence": 0.5049
+    },
+    {
+      "crop_path": "test/img1295_ann2216_HK-64636.jpg",
+      "true_catalog_id": "HK-64636",
+      "pred_catalog_id": "HK-27294",
+      "confidence": 0.5193
+    },
+    {
+      "crop_path": "test/img3776_ann6424_HK-62748.jpg",
+      "true_catalog_id": "HK-62748",
+      "pred_catalog_id": "HK-64636",
+      "confidence": 0.3027
+    },
+    {
+      "crop_path": "test/img4600_ann7915_HK-48662.jpg",
+      "true_catalog_id": "HK-48662",
+      "pred_catalog_id": "HK-49649",
+      "confidence": 0.3228
+    },
+    {
+      "crop_path": "test/img6485_ann11101_HK-61383.jpg",
+      "true_catalog_id": "HK-61383",
+      "pred_catalog_id": "HK-60268",
+      "confidence": 0.4314
+    },
+    {
+      "crop_path": "test/img7892_ann13435_HK-05565.jpg",
+      "true_catalog_id": "HK-05565",
+      "pred_catalog_id": "HK-56748",
+      "confidence": 0.7529
+    },
+    {
+      "crop_path": "test/img7930_ann13506_HK-43821.jpg",
+      "true_catalog_id": "HK-43821",
+      "pred_catalog_id": "HK-48662",
+      "confidence": 0.2149
+    },
+    {
+      "crop_path": "test/img7930_ann13507_HK-64636.jpg",
+      "true_catalog_id": "HK-64636",
+      "pred_catalog_id": "HK-51223",
+      "confidence": 0.4637
+    },
+    {
+      "crop_path": "test/img7930_ann13509_HK-44466.jpg",
+      "true_catalog_id": "HK-44466",
+      "pred_catalog_id": "HK-43821",
+      "confidence": 0.3907
+    },
+    {
+      "crop_path": "test/img5597_ann9591_HK-27294.jpg",
+      "true_catalog_id": "HK-27294",
+      "pred_catalog_id": "HK-51223",
+      "confidence": 0.3554
+    },
+    {
+      "crop_path": "test/img5477_ann9383_HK-42892.jpg",
+      "true_catalog_id": "HK-42892",
+      "pred_catalog_id": "HK-64636",
+      "confidence": 0.3479
+    },
+    {
+      "crop_path": "test/img5477_ann9385_HK-64636.jpg",
+      "true_catalog_id": "HK-64636",
+      "pred_catalog_id": "HK-49649",
+      "confidence": 0.2643
+    },
+    {
+      "crop_path": "test/img5477_ann9387_HK-49649.jpg",
+      "true_catalog_id": "HK-49649",
+      "pred_catalog_id": "HK-27294",
+      "confidence": 0.9465
+    },
+    {
+      "crop_path": "test/img5180_ann8859_HK-44618.jpg",
+      "true_catalog_id": "HK-44618",
+      "pred_catalog_id": "HK-63599",
+      "confidence": 0.5988
+    },
+    {
+      "crop_path": "test/img5180_ann8861_HK-05565.jpg",
+      "true_catalog_id": "HK-05565",
+      "pred_catalog_id": "HK-66464",
+      "confidence": 0.3965
+    },
+    {
+      "crop_path": "test/img5180_ann8862_HK-34319.jpg",
+      "true_catalog_id": "HK-34319",
+      "pred_catalog_id": "HK-64095",
+      "confidence": 0.5443
+    },
+    {
+      "crop_path": "test/img7600_ann12960_HK-48662.jpg",
+      "true_catalog_id": "HK-48662",
+      "pred_catalog_id": "HK-43821",
+      "confidence": 0.7171
+    },
+    {
+      "crop_path": "test/img7600_ann12961_HK-44466.jpg",
+      "true_catalog_id": "HK-44466",
+      "pred_catalog_id": "HK-61383",
+      "confidence": 0.5977
+    },
+    {
+      "crop_path": "test/img7600_ann12963_HK-64276.jpg",
+      "true_catalog_id": "HK-64276",
+      "pred_catalog_id": "HK-43787",
+      "confidence": 0.582
+    },
+    {
+      "crop_path": "test/img1027_ann1779_HK-56748.jpg",
+      "true_catalog_id": "HK-56748",
+      "pred_catalog_id": "HK-05565",
+      "confidence": 0.7709
+    },
+    {
+      "crop_path": "test/img5241_ann8974_HK-42892.jpg",
+      "true_catalog_id": "HK-42892",
+      "pred_catalog_id": "HK-56748",
+      "confidence": 0.3048
+    },
+    {
+      "crop_path": "test/img805_ann1403_HK-44466.jpg",
+      "true_catalog_id": "HK-44466",
+      "pred_catalog_id": "HK-27294",
+      "confidence": 0.3061
+    },
+    {
+      "crop_path": "test/img805_ann1404_HK-62748.jpg",
+      "true_catalog_id": "HK-62748",
+      "pred_catalog_id": "HK-64636",
+      "confidence": 0.436
+    },
+    {
+      "crop_path": "test/img1315_ann2246_HK-56748.jpg",
+      "true_catalog_id": "HK-56748",
+      "pred_catalog_id": "HK-27294",
+      "confidence": 0.9298
+    }
+  ]
+}

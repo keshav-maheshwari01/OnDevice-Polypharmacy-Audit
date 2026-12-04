@@ -1,0 +1,457 @@
+{
+  "catalog_version": "mediseg-32-v1.0",
+  "num_classes": 32,
+  "license": "CC BY 4.0 (MEDISEG)",
+  "items": [
+    {
+      "catalog_id": "HK-05565",
+      "class_index": 0,
+      "display_name": "LASIX TAB 40MG",
+      "strength": "40MG",
+      "ingredient_ids": [
+        "ing_furosemide"
+      ],
+      "raw_ingredients": [
+        "frusemide"
+      ],
+      "certificate_holder": "SANOFI HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/129175"
+    },
+    {
+      "catalog_id": "HK-27294",
+      "class_index": 1,
+      "display_name": "CORDARONE TAB 200MG",
+      "strength": "200MG",
+      "ingredient_ids": [
+        "ing_amiodarone"
+      ],
+      "raw_ingredients": [
+        "amiodarone hydrochloride"
+      ],
+      "certificate_holder": "SANOFI HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/129167"
+    },
+    {
+      "catalog_id": "HK-34319",
+      "class_index": 2,
+      "display_name": "COLCINA TAB 0.5MG",
+      "strength": "0.5MG",
+      "ingredient_ids": [
+        "ing_colchicine"
+      ],
+      "raw_ingredients": [
+        "colchicine"
+      ],
+      "certificate_holder": "JEAN-MARIE PHARMACAL CO LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/111463"
+    },
+    {
+      "catalog_id": "HK-41421",
+      "class_index": 3,
+      "display_name": "WARFARIN TAB 1MG (TEVA)",
+      "strength": "1MG",
+      "ingredient_ids": [
+        "ing_warfarin"
+      ],
+      "raw_ingredients": [
+        "warfarin sodium"
+      ],
+      "certificate_holder": "TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail2/en/consumer/129519"
+    },
+    {
+      "catalog_id": "HK-42885",
+      "class_index": 4,
+      "display_name": "ARICEPT TAB 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_donepezil"
+      ],
+      "raw_ingredients": [
+        "donepezil hydrochloride"
+      ],
+      "certificate_holder": "EISAI (HONG KONG) CO LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/121759"
+    },
+    {
+      "catalog_id": "HK-42892",
+      "class_index": 5,
+      "display_name": "APROVEL TAB 300MG",
+      "strength": "300MG",
+      "ingredient_ids": [
+        "ing_irbesartan"
+      ],
+      "raw_ingredients": [
+        "irbesartan"
+      ],
+      "certificate_holder": "SANOFI HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/129194"
+    },
+    {
+      "catalog_id": "HK-43787",
+      "class_index": 6,
+      "display_name": "PLAVIX TAB 75MG",
+      "strength": "75MG",
+      "ingredient_ids": [
+        "ing_clopidogrel"
+      ],
+      "raw_ingredients": [
+        "clopidogrel (as bisulfate)"
+      ],
+      "certificate_holder": "SANOFI HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/129195"
+    },
+    {
+      "catalog_id": "HK-43821",
+      "class_index": 7,
+      "display_name": "EUROVAN TAB 7.5MG",
+      "strength": "7.5MG",
+      "ingredient_ids": [
+        "ing_zopiclone"
+      ],
+      "raw_ingredients": [
+        "zopiclone"
+      ],
+      "certificate_holder": "EUROPHARM LAB CO LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail2/en/consumer/112133"
+    },
+    {
+      "catalog_id": "HK-44466",
+      "class_index": 8,
+      "display_name": "METLOL TAB 50MG",
+      "strength": "50MG",
+      "ingredient_ids": [
+        "ing_metoprolol"
+      ],
+      "raw_ingredients": [
+        "metoprolol tartrate"
+      ],
+      "certificate_holder": "APT PHARMA LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/111984"
+    },
+    {
+      "catalog_id": "HK-44618",
+      "class_index": 9,
+      "display_name": "PRAZON TAB 1MG",
+      "strength": "1MG",
+      "ingredient_ids": [
+        "ing_prazosin"
+      ],
+      "raw_ingredients": [
+        "prazosin (as hydrochloride)"
+      ],
+      "certificate_holder": "APT PHARMA LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/113702"
+    },
+    {
+      "catalog_id": "HK-44679",
+      "class_index": 10,
+      "display_name": "PREDNIS TAB 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_prednisolone"
+      ],
+      "raw_ingredients": [
+        "prednisolone"
+      ],
+      "certificate_holder": "APT PHARMA LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/112349"
+    },
+    {
+      "catalog_id": "HK-45062",
+      "class_index": 11,
+      "display_name": "PRAZON PLUS TAB 2MG",
+      "strength": "2MG",
+      "ingredient_ids": [
+        "ing_prazosin"
+      ],
+      "raw_ingredients": [
+        "prazosin (as hydrochloride)"
+      ],
+      "certificate_holder": "APT PHARMA LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/112389"
+    },
+    {
+      "catalog_id": "HK-47882",
+      "class_index": 12,
+      "display_name": "ACTOS TAB 15MG",
+      "strength": "15MG",
+      "ingredient_ids": [
+        "ing_pioglitazone"
+      ],
+      "raw_ingredients": [
+        "pioglitazone (as hydrochloride)"
+      ],
+      "certificate_holder": "CELLTRION HEALTHCARE HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/140213"
+    },
+    {
+      "catalog_id": "HK-48662",
+      "class_index": 13,
+      "display_name": "CONCOR TAB 2.5MG",
+      "strength": "2.5MG",
+      "ingredient_ids": [
+        "ing_bisoprolol"
+      ],
+      "raw_ingredients": [
+        "bisoprolol fumarate"
+      ],
+      "certificate_holder": "MERCK PHARMACEUTICAL (HK) LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/112698"
+    },
+    {
+      "catalog_id": "HK-49649",
+      "class_index": 14,
+      "display_name": "BETALOC ZOK TAB 25MG",
+      "strength": "25MG",
+      "ingredient_ids": [
+        "ing_metoprolol"
+      ],
+      "raw_ingredients": [
+        "metoprolol tartrate (as metoprolol succinate)"
+      ],
+      "certificate_holder": "ASTRAZENECA HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/153057"
+    },
+    {
+      "catalog_id": "HK-51223",
+      "class_index": 15,
+      "display_name": "EZETROL TAB 10 MG",
+      "strength": "10 MG",
+      "ingredient_ids": [
+        "ing_ezetimibe"
+      ],
+      "raw_ingredients": [
+        "ezetimibe"
+      ],
+      "certificate_holder": "ORGANON HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/138787"
+    },
+    {
+      "catalog_id": "HK-54320",
+      "class_index": 16,
+      "display_name": "LISIPRIL TAB 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_lisinopril"
+      ],
+      "raw_ingredients": [
+        "lisinopril"
+      ],
+      "certificate_holder": "APT PHARMA LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/113740"
+    },
+    {
+      "catalog_id": "HK-55631",
+      "class_index": 17,
+      "display_name": "HARNAL OCAS TAB 0.4MG",
+      "strength": "0.4MG",
+      "ingredient_ids": [
+        "ing_tamsulosin"
+      ],
+      "raw_ingredients": [
+        "tamsulosin hydrochloride"
+      ],
+      "certificate_holder": "ASTELLAS PHARMA HONG KONG COMPANY LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail2/en/consumer/115193"
+    },
+    {
+      "catalog_id": "HK-56581",
+      "class_index": 18,
+      "display_name": "AMLODIPINE-TEVA TAB 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_amlodipine"
+      ],
+      "raw_ingredients": [
+        "amlodipine (as besilate)"
+      ],
+      "certificate_holder": "TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/127828"
+    },
+    {
+      "catalog_id": "HK-56582",
+      "class_index": 19,
+      "display_name": "AMLODIPINE-TEVA TAB 10MG",
+      "strength": "10MG",
+      "ingredient_ids": [
+        "ing_amlodipine"
+      ],
+      "raw_ingredients": [
+        "amlodipine (as besilate)"
+      ],
+      "certificate_holder": "TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/127813"
+    },
+    {
+      "catalog_id": "HK-56748",
+      "class_index": 20,
+      "display_name": "VICK-FLECAINIDE TAB 100MG",
+      "strength": "100MG",
+      "ingredient_ids": [
+        "ing_flecainide"
+      ],
+      "raw_ingredients": [
+        "flecainide acetate"
+      ],
+      "certificate_holder": "VICKMANS LABORATORIES LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/114472"
+    },
+    {
+      "catalog_id": "HK-60268",
+      "class_index": 21,
+      "display_name": "REMIRTA ORODISPERSIBLE TAB 15MG",
+      "strength": "15MG",
+      "ingredient_ids": [
+        "ing_mirtazapine"
+      ],
+      "raw_ingredients": [
+        "mirtazapine"
+      ],
+      "certificate_holder": "TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail2/en/consumer/115404"
+    },
+    {
+      "catalog_id": "HK-61383",
+      "class_index": 22,
+      "display_name": "TRAJENTA FILM COATED TABLET 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_linagliptin"
+      ],
+      "raw_ingredients": [
+        "linagliptin"
+      ],
+      "certificate_holder": "BOEHRINGER INGELHEIM (HK) LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/116294"
+    },
+    {
+      "catalog_id": "HK-62094",
+      "class_index": 23,
+      "display_name": "ELIQUIS TAB 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_apixaban"
+      ],
+      "raw_ingredients": [
+        "apixaban"
+      ],
+      "certificate_holder": "PFIZER CORPORATION HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/138581"
+    },
+    {
+      "catalog_id": "HK-62748",
+      "class_index": 24,
+      "display_name": "MEMANTINE ACTAVIS FILM-COATED TABLETS 10MG",
+      "strength": "10MG",
+      "ingredient_ids": [
+        "ing_memantine"
+      ],
+      "raw_ingredients": [
+        "memantine hydrochloride"
+      ],
+      "certificate_holder": "TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/117637"
+    },
+    {
+      "catalog_id": "HK-63599",
+      "class_index": 25,
+      "display_name": "BRINTELLIX TABLETS 20MG",
+      "strength": "20MG",
+      "ingredient_ids": [
+        "ing_vortioxetine"
+      ],
+      "raw_ingredients": [
+        "vortioxetine (as hydrobromide)"
+      ],
+      "certificate_holder": "Lundbeck HK Limited",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail2/en/consumer/118192"
+    },
+    {
+      "catalog_id": "HK-64095",
+      "class_index": 26,
+      "display_name": "JARDIANCE TABLETS 10MG",
+      "strength": "10MG",
+      "ingredient_ids": [
+        "ing_empagliflozin"
+      ],
+      "raw_ingredients": [
+        "empagliflozin"
+      ],
+      "certificate_holder": "BOEHRINGER INGELHEIM (HK) LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/118410"
+    },
+    {
+      "catalog_id": "HK-64276",
+      "class_index": 27,
+      "display_name": "ACCORD TOLTERODINE TABLETS 2MG",
+      "strength": "2MG",
+      "ingredient_ids": [
+        "ing_tolterodine"
+      ],
+      "raw_ingredients": [
+        "tolterodine tartrate"
+      ],
+      "certificate_holder": "I & C (HONG KONG) LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/120484"
+    },
+    {
+      "catalog_id": "HK-64636",
+      "class_index": 28,
+      "display_name": "ATOZET TABLETS 10MG/20MG",
+      "strength": "10MG / 20MG",
+      "ingredient_ids": [
+        "ing_atorvastatin",
+        "ing_ezetimibe"
+      ],
+      "raw_ingredients": [
+        "atorvastatin (as calcium)",
+        "ezetimibe"
+      ],
+      "certificate_holder": "ORGANON HONG KONG LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/138811"
+    },
+    {
+      "catalog_id": "HK-65191",
+      "class_index": 29,
+      "display_name": "METOPROLOL KRKA PROLONGED-RELEASE TABLETS 25MG",
+      "strength": "25MG",
+      "ingredient_ids": [
+        "ing_metoprolol"
+      ],
+      "raw_ingredients": [
+        "metoprolol tartrate (as metoprolol succinate)"
+      ],
+      "certificate_holder": "SINO PACIFIC PHARMA COMPANY LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/119181"
+    },
+    {
+      "catalog_id": "HK-65248",
+      "class_index": 30,
+      "display_name": "PANTOPRAZOLE SANDOZ GASTRO-RESISTANT TABLETS 40 MG",
+      "strength": "40 MG",
+      "ingredient_ids": [
+        "ing_pantoprazole"
+      ],
+      "raw_ingredients": [
+        "pantoprazole (as sodium)"
+      ],
+      "certificate_holder": "NOVARTIS PHARMACEUTICALS (HK) LIMITED",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/125897"
+    },
+    {
+      "catalog_id": "HK-66464",
+      "class_index": 31,
+      "display_name": "BISOSTAD 5 TABLETS 5MG",
+      "strength": "5MG",
+      "ingredient_ids": [
+        "ing_bisoprolol"
+      ],
+      "raw_ingredients": [
+        "bisoprolol fumarate"
+      ],
+      "certificate_holder": "HONG KONG MEDICAL SUPPLIES LTD",
+      "source_url": "https://www.drugoffice.gov.hk/eps/drug/productDetail/en/pharmaceutical_trade/124371"
+    }
+  ]
+}

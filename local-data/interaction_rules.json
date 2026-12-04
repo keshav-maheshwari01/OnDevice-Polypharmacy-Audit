@@ -1,0 +1,127 @@
+{
+  "rule_set_version": "mediseg-dailymed-rules-v1.0",
+  "review_date": "2026-12-04",
+  "scope_note": "Curated academic prototype rule set covering selected ingredient pairs present in the MEDISEG 32-pill catalog. Absence of a rule does not indicate safety.",
+  "rules": [
+    {
+      "rule_id": "R001",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_warfarin",
+      "severity": "High",
+      "summary": "Amiodarone inhibits warfarin metabolism (CYP2C9/CYP3A4), markedly increasing INR and bleeding risk; FDA labeling notes close INR monitoring and anticoagulant review.",
+      "source": "DailyMed FDA Drug Labeling (Warfarin / Amiodarone)",
+      "label_id": "DAILYMED-REF-WARFARIN-AMIODARONE",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R002",
+      "ingredient_1": "ing_apixaban",
+      "ingredient_2": "ing_warfarin",
+      "severity": "High",
+      "summary": "Concomitant use of multiple anticoagulants increases the risk of serious or fatal bleeding (DailyMed Eliquis/Warfarin labeling).",
+      "source": "DailyMed FDA Drug Labeling (Apixaban / Warfarin)",
+      "label_id": "DAILYMED-REF-APIXABAN-WARFARIN",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R003",
+      "ingredient_1": "ing_apixaban",
+      "ingredient_2": "ing_clopidogrel",
+      "severity": "High",
+      "summary": "Co-administration of an oral anticoagulant with an antiplatelet agent increases the risk of serious bleeding (DailyMed Eliquis labeling).",
+      "source": "DailyMed FDA Drug Labeling (Apixaban)",
+      "label_id": "DAILYMED-REF-APIXABAN-CLOPIDOGREL",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R004",
+      "ingredient_1": "ing_clopidogrel",
+      "ingredient_2": "ing_warfarin",
+      "severity": "High",
+      "summary": "Concurrent antiplatelet and vitamin K antagonist therapy increases bleeding risk and requires clinician evaluation.",
+      "source": "DailyMed FDA Drug Labeling (Clopidogrel / Warfarin)",
+      "label_id": "DAILYMED-REF-CLOPIDOGREL-WARFARIN",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R005",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_flecainide",
+      "severity": "High",
+      "summary": "Amiodarone inhibits flecainide metabolism and raises plasma flecainide concentrations, increasing proarrhythmic and cardiac conduction risks.",
+      "source": "DailyMed FDA Drug Labeling (Amiodarone / Flecainide)",
+      "label_id": "DAILYMED-REF-AMIODARONE-FLECAINIDE",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R006",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_atorvastatin",
+      "severity": "Moderate",
+      "summary": "Amiodarone inhibits CYP3A4-mediated atorvastatin metabolism, increasing systemic exposure and myopathy/rhabdomyolysis risk.",
+      "source": "DailyMed FDA Drug Labeling (Amiodarone / Atorvastatin)",
+      "label_id": "DAILYMED-REF-AMIODARONE-ATORVASTATIN",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R007",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_metoprolol",
+      "severity": "Moderate",
+      "summary": "Additive pharmacodynamic effects on cardiac conduction can increase risk of bradycardia, sinus arrest, or AV block.",
+      "source": "DailyMed FDA Drug Labeling (Amiodarone / Metoprolol)",
+      "label_id": "DAILYMED-REF-AMIODARONE-METOPROLOL",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R008",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_bisoprolol",
+      "severity": "Moderate",
+      "summary": "Additive beta-blocker and antiarrhythmic conduction depression may increase risk of bradycardia or AV block.",
+      "source": "DailyMed FDA Drug Labeling (Amiodarone / Beta-blockers)",
+      "label_id": "DAILYMED-REF-AMIODARONE-BISOPROLOL",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R009",
+      "ingredient_1": "ing_irbesartan",
+      "ingredient_2": "ing_lisinopril",
+      "severity": "High",
+      "summary": "Dual renin-angiotensin system blockade (ARB + ACE inhibitor) increases risk of hypotension, hyperkalemia, and renal impairment.",
+      "source": "DailyMed FDA Drug Labeling (Irbesartan / Lisinopril)",
+      "label_id": "DAILYMED-REF-IRBESARTAN-LISINOPRIL",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R010",
+      "ingredient_1": "ing_furosemide",
+      "ingredient_2": "ing_lisinopril",
+      "severity": "Moderate",
+      "summary": "Initiating or combining an ACE inhibitor with loop diuretic therapy can cause excessive symptomatic hypotension.",
+      "source": "DailyMed FDA Drug Labeling (Lisinopril / Furosemide)",
+      "label_id": "DAILYMED-REF-LISINOPRIL-FUROSEMIDE",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R011",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_clopidogrel",
+      "severity": "Moderate",
+      "summary": "DailyMed labeling notes a potential CYP-mediated interaction with amiodarone that may reduce formation of clopidogrel's active antiplatelet metabolite.",
+      "source": "DailyMed FDA Drug Labeling (Clopidogrel / Amiodarone)",
+      "label_id": "DAILYMED-REF-CLOPIDOGREL-AMIODARONE",
+      "review_date": "2026-12-04"
+    },
+    {
+      "rule_id": "R012",
+      "ingredient_1": "ing_amiodarone",
+      "ingredient_2": "ing_colchicine",
+      "severity": "Moderate",
+      "summary": "P-gp and CYP3A4 inhibition by amiodarone may elevate colchicine exposure and toxicity risk.",
+      "source": "DailyMed FDA Drug Labeling (Amiodarone / Colchicine)",
+      "label_id": "DAILYMED-REF-AMIODARONE-COLCHICINE",
+      "review_date": "2026-12-04"
+    }
+  ]
+}

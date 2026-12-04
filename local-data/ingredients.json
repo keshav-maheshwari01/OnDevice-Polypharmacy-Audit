@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "source": "MEDISEG metadata.csv (Hong Kong Drug Office registered products)",
+  "ingredients": [
+    {
+      "ingredient_id": "ing_amiodarone",
+      "canonical_name": "amiodarone",
+      "raw_synonyms": [
+        "amiodarone hydrochloride"
+      ]
+    },
+    {
+      "ingredient_id": "ing_amlodipine",
+      "canonical_name": "amlodipine",
+      "raw_synonyms": [
+        "amlodipine (as besilate)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_apixaban",
+      "canonical_name": "apixaban",
+      "raw_synonyms": [
+        "apixaban"
+      ]
+    },
+    {
+      "ingredient_id": "ing_atorvastatin",
+      "canonical_name": "atorvastatin",
+      "raw_synonyms": [
+        "atorvastatin (as calcium)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_bisoprolol",
+      "canonical_name": "bisoprolol",
+      "raw_synonyms": [
+        "bisoprolol fumarate"
+      ]
+    },
+    {
+      "ingredient_id": "ing_clopidogrel",
+      "canonical_name": "clopidogrel",
+      "raw_synonyms": [
+        "clopidogrel (as bisulfate)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_colchicine",
+      "canonical_name": "colchicine",
+      "raw_synonyms": [
+        "colchicine"
+      ]
+    },
+    {
+      "ingredient_id": "ing_donepezil",
+      "canonical_name": "donepezil",
+      "raw_synonyms": [
+        "donepezil hydrochloride"
+      ]
+    },
+    {
+      "ingredient_id": "ing_empagliflozin",
+      "canonical_name": "empagliflozin",
+      "raw_synonyms": [
+        "empagliflozin"
+      ]
+    },
+    {
+      "ingredient_id": "ing_ezetimibe",
+      "canonical_name": "ezetimibe",
+      "raw_synonyms": [
+        "ezetimibe"
+      ]
+    },
+    {
+      "ingredient_id": "ing_flecainide",
+      "canonical_name": "flecainide",
+      "raw_synonyms": [
+        "flecainide acetate"
+      ]
+    },
+    {
+      "ingredient_id": "ing_furosemide",
+      "canonical_name": "furosemide",
+      "raw_synonyms": [
+        "frusemide"
+      ]
+    },
+    {
+      "ingredient_id": "ing_irbesartan",
+      "canonical_name": "irbesartan",
+      "raw_synonyms": [
+        "irbesartan"
+      ]
+    },
+    {
+      "ingredient_id": "ing_linagliptin",
+      "canonical_name": "linagliptin",
+      "raw_synonyms": [
+        "linagliptin"
+      ]
+    },
+    {
+      "ingredient_id": "ing_lisinopril",
+      "canonical_name": "lisinopril",
+      "raw_synonyms": [
+        "lisinopril"
+      ]
+    },
+    {
+      "ingredient_id": "ing_memantine",
+      "canonical_name": "memantine",
+      "raw_synonyms": [
+        "memantine hydrochloride"
+      ]
+    },
+    {
+      "ingredient_id": "ing_metoprolol",
+      "canonical_name": "metoprolol",
+      "raw_synonyms": [
+        "metoprolol tartrate",
+        "metoprolol tartrate (as metoprolol succinate)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_mirtazapine",
+      "canonical_name": "mirtazapine",
+      "raw_synonyms": [
+        "mirtazapine"
+      ]
+    },
+    {
+      "ingredient_id": "ing_pantoprazole",
+      "canonical_name": "pantoprazole",
+      "raw_synonyms": [
+        "pantoprazole (as sodium)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_pioglitazone",
+      "canonical_name": "pioglitazone",
+      "raw_synonyms": [
+        "pioglitazone (as hydrochloride)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_prazosin",
+      "canonical_name": "prazosin",
+      "raw_synonyms": [
+        "prazosin (as hydrochloride)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_prednisolone",
+      "canonical_name": "prednisolone",
+      "raw_synonyms": [
+        "prednisolone"
+      ]
+    },
+    {
+      "ingredient_id": "ing_tamsulosin",
+      "canonical_name": "tamsulosin",
+      "raw_synonyms": [
+        "tamsulosin hydrochloride"
+      ]
+    },
+    {
+      "ingredient_id": "ing_tolterodine",
+      "canonical_name": "tolterodine",
+      "raw_synonyms": [
+        "tolterodine tartrate"
+      ]
+    },
+    {
+      "ingredient_id": "ing_vortioxetine",
+      "canonical_name": "vortioxetine",
+      "raw_synonyms": [
+        "vortioxetine (as hydrobromide)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_warfarin",
+      "canonical_name": "warfarin",
+      "raw_synonyms": [
+        "warfarin sodium"
+      ]
+    },
+    {
+      "ingredient_id": "ing_zopiclone",
+      "canonical_name": "zopiclone",
+      "raw_synonyms": [
+        "zopiclone"
+      ]
+    }
+  ]
+}

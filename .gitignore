@@ -1,10 +1,11 @@
-<<<<<<< HEAD
 # dataset (large, and ePillID has its own download and license)
 data/
 
 # model files
 models/*.pt
+models/*.onnx
 models/*_backup.pt
+local-data/custom_refs/
 
 # python
 __pycache__/
@@ -21,7 +22,6 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
-=======
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -240,4 +240,3 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
->>>>>>> b1ef820a73a8e99138040e9fba4079c6ed1f7b51

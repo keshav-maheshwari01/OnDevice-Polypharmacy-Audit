@@ -1,0 +1,49 @@
+project:
+  name: OnDevice-Polypharmacy-Audit
+  team: Team 84
+  seed: 42
+
+paths:
+  mediseg_root: data/raw/MEDISEG
+  mediseg_32_annotations: data/raw/MEDISEG/32pills/annotations.json
+  mediseg_32_images: data/raw/MEDISEG/32pills/images
+  mediseg_metadata: data/raw/MEDISEG/metadata.csv
+  processed_root: data/mediseg_processed
+  local_data_root: local-data
+  models_dir: models
+  evaluation_dir: evaluation
+  epillid_models_dir: models/epillid
+  epillid_catalogs_dir: local-data/epillid_catalogs
+  epillid_images_dir: data/raw/epillid/ePillID_data/classification_data
+
+dataset:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  crop_padding_ratio: 0.10
+  min_box_pixels: 12
+
+quality:
+  min_width: 128
+  min_height: 128
+  min_brightness: 30.0
+  max_brightness: 248.0
+  min_blur_variance: 15.0
+
+detection:
+  input_size: 320
+  epochs: 12
+  batch_size: 8
+  learning_rate: 0.0005
+  score_threshold: 0.35
+  nms_iou_threshold: 0.45
+  eval_iou_threshold: 0.50
+
+classification:
+  input_size: 224
+  epochs: 15
+  batch_size: 32
+  learning_rate: 0.0003
+  top_k: 5
+  default_unknown_threshold: 0.50
+  target_false_accept_rate: 0.10

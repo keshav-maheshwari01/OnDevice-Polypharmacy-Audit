@@ -1,0 +1,18 @@
+{
+  "name": "MediLens Local — On-Device Polypharmacy Audit",
+  "short_name": "MediLens",
+  "description": "Local-first multi-pill identification and drug interaction audit web app.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#1769d0",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

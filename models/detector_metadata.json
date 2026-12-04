@@ -1,0 +1,230 @@
+{
+  "architecture": "tf_efficientdet_lite0",
+  "device_trained": "cuda",
+  "num_classes": 1,
+  "input_size": 320,
+  "best_metrics": {
+    "best_epoch": 12,
+    "precision": 0.9711,
+    "recall": 0.8954,
+    "f1": 0.9318,
+    "map50": 0.9646,
+    "map50_95": 0.8038,
+    "tp": 1884,
+    "fp": 56,
+    "fn": 220
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2787,
+      "val_precision": 0.9492,
+      "val_recall": 0.799,
+      "val_map50": 0.9166,
+      "val_map50_95": 0.72
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1902,
+      "val_precision": 0.9338,
+      "val_recall": 0.8384,
+      "val_map50": 0.9296,
+      "val_map50_95": 0.7287
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1695,
+      "val_precision": 0.955,
+      "val_recall": 0.8779,
+      "val_map50": 0.9492,
+      "val_map50_95": 0.7458
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1563,
+      "val_precision": 0.8964,
+      "val_recall": 0.8674,
+      "val_map50": 0.9256,
+      "val_map50_95": 0.719
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1405,
+      "val_precision": 0.9283,
+      "val_recall": 0.8864,
+      "val_map50": 0.9443,
+      "val_map50_95": 0.7643
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1326,
+      "val_precision": 0.9708,
+      "val_recall": 0.885,
+      "val_map50": 0.9613,
+      "val_map50_95": 0.7741
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1222,
+      "val_precision": 0.9396,
+      "val_recall": 0.9102,
+      "val_map50": 0.9498,
+      "val_map50_95": 0.7759
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.1146,
+      "val_precision": 0.9555,
+      "val_recall": 0.8978,
+      "val_map50": 0.9547,
+      "val_map50_95": 0.7882
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.1091,
+      "val_precision": 0.967,
+      "val_recall": 0.8926,
+      "val_map50": 0.9619,
+      "val_map50_95": 0.7952
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.1008,
+      "val_precision": 0.9685,
+      "val_recall": 0.8926,
+      "val_map50": 0.9632,
+      "val_map50_95": 0.7997
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0956,
+      "val_precision": 0.9696,
+      "val_recall": 0.894,
+      "val_map50": 0.9638,
+      "val_map50_95": 0.8042
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0932,
+      "val_precision": 0.9711,
+      "val_recall": 0.8954,
+      "val_map50": 0.9646,
+      "val_map50_95": 0.8038
+    }
+  ],
+  "tflite_export": {
+    "tflite_path": "models\\detector.tflite",
+    "anchors_path": "models\\detector_anchors.npy",
+    "size_mb": 12.539,
+    "input_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "input_layout": "NHWC",
+    "output_mapping": [
+      {
+        "name": "cls_0",
+        "tflite_tensor_index": 0,
+        "shape": [
+          1,
+          40,
+          40,
+          9
+        ]
+      },
+      {
+        "name": "cls_1",
+        "tflite_tensor_index": 1,
+        "shape": [
+          1,
+          20,
+          20,
+          9
+        ]
+      },
+      {
+        "name": "cls_2",
+        "tflite_tensor_index": 2,
+        "shape": [
+          1,
+          10,
+          10,
+          9
+        ]
+      },
+      {
+        "name": "cls_3",
+        "tflite_tensor_index": 3,
+        "shape": [
+          1,
+          5,
+          5,
+          9
+        ]
+      },
+      {
+        "name": "cls_4",
+        "tflite_tensor_index": 4,
+        "shape": [
+          1,
+          3,
+          3,
+          9
+        ]
+      },
+      {
+        "name": "box_0",
+        "tflite_tensor_index": 5,
+        "shape": [
+          1,
+          40,
+          40,
+          36
+        ]
+      },
+      {
+        "name": "box_1",
+        "tflite_tensor_index": 6,
+        "shape": [
+          1,
+          20,
+          20,
+          36
+        ]
+      },
+      {
+        "name": "box_2",
+        "tflite_tensor_index": 7,
+        "shape": [
+          1,
+          10,
+          10,
+          36
+        ]
+      },
+      {
+        "name": "box_3",
+        "tflite_tensor_index": 8,
+        "shape": [
+          1,
+          5,
+          5,
+          36
+        ]
+      },
+      {
+        "name": "box_4",
+        "tflite_tensor_index": 9,
+        "shape": [
+          1,
+          3,
+          3,
+          36
+        ]
+      }
+    ],
+    "max_abs_diff_vs_pytorch": 8e-06
+  }
+}

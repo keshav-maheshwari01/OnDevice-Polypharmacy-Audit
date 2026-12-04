@@ -1,0 +1,41 @@
+{
+  "dataset_name": "MEDISEG 32pills",
+  "license": "CC BY 4.0",
+  "source_annotations": "data\\raw\\MEDISEG\\32pills\\annotations.json",
+  "raw_image_count": 8261,
+  "valid_image_count": 8248,
+  "corrupt_or_missing_images": [],
+  "empty_annotation_images": [
+    "20240228_152540_jpg.rf.089805de1a7d4db47dce478bd886d12f.jpg",
+    "IMG_6159_jpg.rf.208e34ab441f970e8808ddad8c986a3e.jpg",
+    "IMG_6128_jpg.rf.315709be3af4915aacc974531b6b5ded.jpg",
+    "20240228_152604_jpg.rf.3c371b3faa7f3d29c3332be4e6152230.jpg",
+    "IMG_6129_jpg.rf.41b661d688e157b02f8b84b943bfe36f.jpg",
+    "IMG_6228_JPG.rf.62dff40fddcd69dc06a24beba396a12d.jpg",
+    "IMG_6116_jpg.rf.8c931f11739a183c7e2b18a0477cf476.jpg",
+    "IMG_6441_2_jpg.rf.a1bb5e4d5a42adfee478217e5f9239cb.jpg",
+    "IMG_5921_JPG.rf.a9edcecd95f70da9283a9a8fa3744990.jpg",
+    "IMG_4651_jpg.rf.b84e212ce9ab21a578d13d7c124761ea.jpg",
+    "IMG_2178_JPEG.rf.cbd6763beaaee2b988d1948eeecb0306.jpg",
+    "IMG_2101_JPEG.rf.cde22a7260c5fb1a6f0234a554795a68.jpg",
+    "IMG_6117_jpg.rf.dd88a550b3b41feb40d4799391ae896d.jpg"
+  ],
+  "duplicate_md5_images_removed": 0,
+  "dropped_boxes": 49,
+  "num_classes": 32,
+  "splits": {
+    "train": {
+      "images": 5773,
+      "boxes_and_crops": 9794
+    },
+    "val": {
+      "images": 1237,
+      "boxes_and_crops": 2104
+    },
+    "test": {
+      "images": 1238,
+      "boxes_and_crops": 2122
+    }
+  },
+  "leakage_check_passed": true
+}
