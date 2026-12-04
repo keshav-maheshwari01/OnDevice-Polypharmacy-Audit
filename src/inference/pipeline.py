@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+import gc
 import io
 import json
 import os
@@ -350,6 +351,10 @@ class ImageScanner:
         if n in self._epillid_torch_models:
             return self._epillid_torch_models[n]
         from torchvision.models import mobilenet_v3_small
+
+        if os.environ.get("LOW_RAM_MODE", "").strip() == "1" and self._epillid_torch_models:
+            self._epillid_torch_models.clear()
+            gc.collect()
 
         model = mobilenet_v3_small(weights=None)
         model.classifier[3] = self._torch.nn.Linear(1024, n)

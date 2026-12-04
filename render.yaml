@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: medilens-local
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: LOW_RAM_MODE
+        value: "1"
